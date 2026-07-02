@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--Item Icon for Home Page-->
+    <item
+        android:id="@+id/nav_Home"
+        android:icon="@drawable/outline_home_24"
+        android:title="My Home"/>
+
+    <!--Item Icon for Cart Page-->
+    <item
+        android:id="@+id/nav_cart"
+        android:icon="@drawable/baseline_shopping_cart_checkout_24"
+        android:title="My Cart"
+        android:checkable="false"/>
+
+    <!--Item Icon for Order Page-->
+    <item
+        android:id="@+id/nav_order"
+        android:icon="@drawable/baseline_room_service_24"
+        android:title="My Order"
+        android:checkable="false"/>
+
+    <!--Item Icon for Feedback Page-->
+    <item
+        android:id="@+id/nav_comments"
+        android:icon="@drawable/baseline_edit_note_24"
+        android:title="Comments"
+        android:checkable="false"/>
+
+</menu>

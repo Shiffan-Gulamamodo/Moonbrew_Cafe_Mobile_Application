@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_coffee_background">#F5EFE6</color>
+    <color name="coffe_background">#D06111</color>
+    <color name="text_input_box_stroke">#B99799</color>
+    <color name="red_active">#D32F2F</color>
+    <color name="grey_inactive">#BDBDBD</color>
+    <color name="gold">#FFD700</color>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Cafe App</string>
+    <string-array name="payment_options">
+        <item>Card</item>
+        <item>Cash</item>
+    </string-array>
+</resources>
